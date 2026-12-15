@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html>
+<head><script src="./_runtime/open-from-disk.js" data-key="9e6cb03a-863e-4cbd-8ff0-128b7bfba1ea"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="_ds/modernist-5153f8e4-6a34-48e0-8cea-0d1dd568b0eb/styles.css">
+<script src="_ds/modernist-5153f8e4-6a34-48e0-8cea-0d1dd568b0eb/_ds_bundle.js"></script>
+<script src="./image-slot.js"></script>
+<style>
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--color-bg); color: var(--color-text); text-wrap: pretty; word-break: keep-all; }
+a { color: inherit; text-decoration: none; }
+a:hover { color: var(--color-accent-700); }
+</style>
+</helmet>
+<div style="min-height: 100vh; font-family: var(--font-body);">
+  <nav class="nav" style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; padding: 16px clamp(20px, 5vw, 72px);">
+    <span class="nav-brand" style="margin-right: auto; letter-spacing: 0.04em;">OBSESSED</span>
+    <a href="#pendants" style="font-size: 15px;">제품</a>
+    <a href="#story" style="font-size: 15px;">스토리</a>
+    <a href="#contact" style="font-size: 15px;">문의</a>
+    <a href="#notice" style="font-size: 15px;">공지사항</a>
+    <a href="#pendants" style="font-size: 15px; font-weight: 600; font-feature-settings: 'tnum' 1;">장바구니 {{ cartCount }}</a>
+  </nav>
+
+  <section style="background: {{ heroBg }}; color: {{ heroInk }};">
+    <div style="max-width: 1320px; margin: 0 auto; padding: clamp(48px, 8vw, 96px) clamp(20px, 5vw, 72px) clamp(40px, 6vw, 72px);">
+      <span style="display: block; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: {{ kickerInk }}; margin-bottom: 24px;">Jewelry by Greta — Seoul</span>
+      <h1 style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: {{ heroSize }}; line-height: 0.92; letter-spacing: -0.035em; margin: 0 0 0 -0.05em; white-space: nowrap;">OBSESSED</h1>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 32px clamp(24px, 5vw, 80px); margin-top: clamp(32px, 5vw, 56px); padding-top: 28px; border-top: 2px solid {{ heroRule }}; align-items: start;">
+        <p style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: clamp(22px, 2.6vw, 32px); line-height: 1.3; margin: 0; max-width: 20ch;">집착할 만큼 좋아하는 것들을, 몸에 걸 수 있게.</p>
+        <div>
+          <p style="font-size: 17px; line-height: 1.7; margin: 0; max-width: 46ch;">실버 925로, 디자이너 그레타의 사소하고 진지한 집착을 담은 주얼리.&nbsp; — 오늘 꽂힌 것이 내일의 펜던트가 됩니다.</p>
+          <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px;">
+            <a class="btn {{ heroBtnClass }}" href="#pendants" style="justify-content: flex-start;">컬렉션 보기</a>
+            <a class="btn btn-ghost" href="#layered" style="justify-content: flex-start; color: {{ heroInk }}; border-color: {{ heroInk }};">레이어링 해보기</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div style="max-width: 1320px; margin: 0 auto; padding: 0 clamp(20px, 5vw, 72px);">
+    <section id="pendants" style="padding: clamp(56px, 9vw, 104px) 0 clamp(48px, 8vw, 84px);">
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 20px clamp(24px, 5vw, 80px); align-items: end; margin-bottom: 40px;">
+        <div>
+          <span style="display: block; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--color-accent-700); margin-bottom: 16px;">Collection 01</span>
+          <h2 style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: clamp(32px, 4.4vw, 56px); line-height: 1.05; letter-spacing: -0.02em; margin: 0;">펜던트</h2>
+          <p style="font-size: 15px; letter-spacing: 0.04em; margin: 10px 0 0; color: color-mix(in srgb, var(--color-text) 70%, transparent);">Obsession Pendants</p>
+        </div>
+        <p style="font-size: 16px; line-height: 1.7; margin: 0; max-width: 48ch; color: color-mix(in srgb, var(--color-text) 80%, transparent);">그레타가 요즘 꽂혀 있는 모티브들을 골라, 극도로 섬세하고 반짝이게 다시 재해석 했습니다. 작지만 가까이 볼수록 디테일이 많은 펜던트.</p>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); column-gap: clamp(16px, 3vw, 32px); border-top: 2px solid var(--color-divider);">
+        <sc-for list="{{ motifs }}" as="m" hint-placeholder-count="3">
+          <article style="padding: 24px 0 8px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; min-width: 0; border-bottom: 2px solid var(--color-divider);">
+            <div style="aspect-ratio: 4 / 5; width: 100%; min-width: 0; position: relative; overflow: hidden;">
+              <image-slot id="{{ m.slot }}" shape="rect" style="position: absolute; inset: 0; width: 100%; height: 100%;" placeholder="{{ m.placeholder }}"></image-slot>
+            </div>
+            <div style="display: flex; gap: 12px; align-items: baseline;">
+              <span style="width: 10px; height: 10px; background: var(--color-accent); flex: none; align-self: center;"></span>
+              <span style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 14px; font-feature-settings: 'tnum' 1;">{{ m.num }}</span>
+              <h3 style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 22px; line-height: 1.3; margin: 0;">{{ m.title }}</h3>
+            </div>
+            <p style="font-size: 15px; line-height: 1.65; margin: 0; max-width: 40ch; color: color-mix(in srgb, var(--color-text) 78%, transparent);">{{ m.desc }}</p>
+            <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding-top: 16px; border-top: 2px solid var(--color-divider);">
+              <span style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 20px; font-feature-settings: 'tnum' 1; color: {{ m.priceInk }};">{{ m.priceLabel }}</span>
+              <sc-if value="{{ m.soldOut }}" hint-placeholder-val="{{ false }}"><span class="tag tag-neutral">품절</span></sc-if>
+            </div>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 120px), 1fr)); gap: 8px; margin-bottom: 20px;">
+              <sc-if value="{{ m.available }}" hint-placeholder-val="{{ true }}">
+                <button class="btn btn-ghost" onClick="{{ m.onAdd }}" style="justify-content: flex-start;">{{ m.addLabel }}</button>
+                <button class="btn btn-primary" onClick="{{ m.onBuy }}" style="justify-content: flex-start;">구매하기</button>
+              </sc-if>
+              <sc-if value="{{ m.soldOut }}" hint-placeholder-val="{{ false }}">
+                <button class="btn btn-ghost" onClick="{{ m.onNotify }}" style="justify-content: flex-start; grid-column: 1 / -1;">{{ m.notifyLabel }}</button>
+              </sc-if>
+            </div>
+          </article>
+        </sc-for>
+      </div>
+    </section>
+
+    <hr style="height: 2px; border: 0; margin: 0; background: var(--color-divider);">
+
+    <section id="layered" style="padding: clamp(56px, 9vw, 104px) 0 clamp(48px, 8vw, 84px);">
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 20px clamp(24px, 5vw, 80px); align-items: end; margin-bottom: 40px;">
+        <div>
+          <span style="display: block; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--color-accent-700); margin-bottom: 16px;">Collection 02</span>
+          <h2 style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: clamp(32px, 4.4vw, 56px); line-height: 1.05; letter-spacing: -0.02em; margin: 0;">레이어링 뱅글 &amp; 링</h2>
+          <p style="font-size: 15px; letter-spacing: 0.04em; margin: 10px 0 0; color: color-mix(in srgb, var(--color-text) 70%, transparent);">Impulse Layered Set</p>
+        </div>
+        <p style="font-size: 16px; line-height: 1.7; margin: 0; max-width: 48ch; color: color-mix(in srgb, var(--color-text) 80%, transparent);">하나만 끼면 심심하니까. 그레타의 감각대로 {{ stackCount }}개를 과감하게 겹쳐 끼우는 스태킹 실버 링과 팔찌. 순서를 바꾸면 매일 다른 조합이 됩니다.</p>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 2px; background: var(--color-divider); border: 2px solid var(--color-divider);">
+        <sc-for list="{{ stack }}" as="s" hint-placeholder-count="4">
+          <div style="background: var(--color-bg); display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto 1fr; min-width: 0;">
+            <div style="aspect-ratio: 1 / 1; width: 100%; min-width: 0; position: relative; overflow: hidden;">
+              <image-slot id="{{ s.slot }}" shape="rect" style="position: absolute; inset: 0; width: 100%; height: 100%;" placeholder="{{ s.placeholder }}"></image-slot>
+            </div>
+            <div style="padding: 16px; display: grid; gap: 14px; align-content: start; border-top: 2px solid var(--color-divider);">
+              <div style="display: flex; justify-content: space-between; gap: 12px; align-items: baseline;">
+                <span style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 17px;">{{ s.name }}</span>
+                <span style="font-size: 13px; letter-spacing: 0.08em; color: var(--color-accent-700); font-feature-settings: 'tnum' 1; white-space: nowrap;">{{ s.layer }}</span>
+              </div>
+              <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;">
+                <span style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 18px; font-feature-settings: 'tnum' 1; color: {{ s.priceInk }};">{{ s.priceLabel }}</span>
+                <sc-if value="{{ s.soldOut }}" hint-placeholder-val="{{ false }}"><span class="tag tag-neutral">품절</span></sc-if>
+              </div>
+              <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 96px), 1fr)); gap: 8px;">
+                <sc-if value="{{ s.available }}" hint-placeholder-val="{{ true }}">
+                  <button class="btn btn-ghost" onClick="{{ s.onAdd }}" style="justify-content: flex-start;">{{ s.addLabel }}</button>
+                  <button class="btn btn-primary" onClick="{{ s.onBuy }}" style="justify-content: flex-start;">구매하기</button>
+                </sc-if>
+                <sc-if value="{{ s.soldOut }}" hint-placeholder-val="{{ false }}">
+                  <button class="btn btn-ghost" onClick="{{ s.onNotify }}" style="justify-content: flex-start; grid-column: 1 / -1;">{{ s.notifyLabel }}</button>
+                </sc-if>
+              </div>
+            </div>
+          </div>
+        </sc-for>
+      </div>
+    </section>
+
+    <hr style="height: 2px; border: 0; margin: 0; background: var(--color-divider);">
+
+    <section id="story" style="padding: clamp(56px, 9vw, 104px) 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 40px clamp(24px, 5vw, 80px); align-items: center;">
+      <div style="aspect-ratio: 4 / 3; width: 100%; min-width: 0; position: relative; overflow: hidden;">
+        <image-slot id="greta-studio" shape="rect" style="position: absolute; inset: 0; width: 100%; height: 100%;" placeholder="그레타의 작업대 사진"></image-slot>
+      </div>
+      <figure style="margin: 0;">
+        <span style="display: block; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--color-accent-700); margin-bottom: 20px;">Story</span>
+        <blockquote style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: clamp(24px, 2.8vw, 36px); line-height: 1.35; letter-spacing: -0.015em; margin: 0; max-width: 24ch;">“저는 좋아하는 게 생기면 끝까지 파요. 그 집착이 제일 솔직한 디자인 이더라고요.”</blockquote>
+        <figcaption style="font-size: 15px; margin-top: 24px; color: color-mix(in srgb, var(--color-text) 70%, transparent);">— 그레타, OBSESSED 대표</figcaption>
+      </figure>
+    </section>
+
+    <hr style="height: 2px; border: 0; margin: 0; background: var(--color-divider);">
+
+    <section id="notice" style="padding: clamp(56px, 9vw, 104px) 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 32px clamp(24px, 5vw, 80px); align-items: start;">
+      <div>
+        <span style="display: block; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--color-accent-700); margin-bottom: 16px;">Notice</span>
+        <h2 style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: clamp(32px, 4.4vw, 56px); line-height: 1.05; letter-spacing: -0.02em; margin: 0;">공지사항</h2>
+      </div>
+      <div style="grid-column: 1 / -1; min-width: 0; border-top: 2px solid var(--color-divider); border-bottom: 2px solid var(--color-divider);">
+        <button onClick="{{ toggleNotice }}" style="all: unset; box-sizing: border-box; width: 100%; cursor: pointer; display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 16px; align-items: center; padding: 22px 0;">
+          <span class="tag tag-accent">안내</span>
+          <span style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: clamp(18px, 2vw, 22px); line-height: 1.35;">배송·교환·반품 안내</span>
+          <span style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 24px; line-height: 1; color: var(--color-accent-700);">{{ noticeIcon }}</span>
+        </button>
+        <sc-if value="{{ noticeOpen }}" hint-placeholder-val="{{ true }}">
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 2px; background: var(--color-divider); border-top: 2px solid var(--color-divider);">
+            <div style="background: var(--color-bg); padding: 20px 20px 24px 0; display: grid; gap: 10px; align-content: start;">
+              <span style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 17px;">배송</span>
+              <p style="font-size: 15px; line-height: 1.7; margin: 0;">결제 후 2–5영업일 이내 출고됩니다. 주문 제작 상품은 7–14영업일이 걸립니다. 배송비 3,000원, 50,000원 이상 구매 시 무료.</p>
+            </div>
+            <div style="background: var(--color-bg); padding: 20px 20px 24px; display: grid; gap: 10px; align-content: start;">
+              <span style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 17px;">교환·반품</span>
+              <p style="font-size: 15px; line-height: 1.7; margin: 0;">상품 수령 후 7일 이내 신청할 수 있습니다. 단순 변심은 왕복 배송비 6,000원이 부과되며, 불량·오배송은 무료입니다.</p>
+            </div>
+            <div style="background: var(--color-bg); padding: 20px 20px 24px; display: grid; gap: 10px; align-content: start;">
+              <span style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 17px;">불가 사항</span>
+              <p style="font-size: 15px; line-height: 1.7; margin: 0;">착용 흔적이 있거나 포장이 훼손된 경우, 각인·사이즈 맞춤 등 주문 제작 상품은 교환·반품이 어렵습니다.</p>
+            </div>
+          </div>
+        </sc-if>
+      </div>
+    </section>
+  </div>
+
+  <section id="contact" style="background: {{ closeBg }}; color: {{ closeInk }};">
+    <div style="max-width: 1320px; margin: 0 auto; padding: clamp(56px, 9vw, 96px) clamp(20px, 5vw, 72px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 40px clamp(24px, 5vw, 80px); align-items: end;">
+      <h3 style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: clamp(36px, 5vw, 60px); line-height: 1.1; letter-spacing: -0.015em; margin: 0;">당신의 다음 집착은 무엇인가요?</h3>
+      <div style="display: grid; border-top: 2px solid {{ closeInk }};">
+        <a href="https://instagram.com/" style="display: flex; justify-content: space-between; gap: 16px; padding: 18px 0; border-bottom: 2px solid {{ closeInk }}; color: {{ closeInk }}; font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: clamp(18px, 2vw, 22px);" target="_blank" rel="noopener noreferrer"><span>Instagram</span><span style="text-align: right;">@obsessed.jewelry ↗</span></a>
+        <a href="mailto:hello@obsessed.kr" style="display: flex; justify-content: space-between; gap: 16px; padding: 18px 0; border-bottom: 2px solid {{ closeInk }}; color: {{ closeInk }}; font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: clamp(18px, 2vw, 22px);" target="_blank" rel="noopener noreferrer"><span>주문 · 협업</span><span style="overflow-wrap: anywhere; text-align: right;">hello@obsessed.kr</span></a>
+      </div>
+    </div>
+  </section>
+
+  <footer style="max-width: 1320px; margin: 0 auto; padding: 28px clamp(20px, 5vw, 72px); font-size: 13px; color: color-mix(in srgb, var(--color-text) 70%, transparent);">© 2026 OBSESSED</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;mood&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Gallery&quot;,&quot;Obsessed&quot;],&quot;default&quot;:&quot;Gallery&quot;,&quot;tsType&quot;:&quot;'Gallery' | 'Obsessed'&quot;,&quot;section&quot;:&quot;Feel&quot;},&quot;voice&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Shout&quot;,&quot;Whisper&quot;],&quot;default&quot;:&quot;Shout&quot;,&quot;tsType&quot;:&quot;'Shout' | 'Whisper'&quot;,&quot;section&quot;:&quot;Feel&quot;},&quot;stackCount&quot;:{&quot;editor&quot;:&quot;int&quot;,&quot;min&quot;:3,&quot;max&quot;:4,&quot;step&quot;:1,&quot;default&quot;:4,&quot;tsType&quot;:&quot;number&quot;,&quot;section&quot;:&quot;Layered Set&quot;}}">
+class Component extends DCLogic {
+  renderVals() {
+    const mood = this.props.mood ?? 'Gallery';
+    const voice = this.props.voice ?? 'Shout';
+    const n = Math.max(3, Math.min(4, this.props.stackCount ?? 4));
+    const red = mood === 'Obsessed';
+    const ink = 'var(--color-text)', paper = 'var(--color-bg)', accent = 'var(--color-accent)';
+    const pieces = [
+      { name: '스파클 체인 링', placeholder: '링 1', price: 48000 },
+      { name: '볼드 실버 뱅글', placeholder: '뱅글', price: 72000 },
+      { name: '트위스트 링', placeholder: '링 2', price: 39000, soldOut: true },
+      { name: '미니 참 브레이슬릿', placeholder: '브레이슬릿', price: 45000 }
+    ];
+    const cart = this.state.cart || {}, notify = this.state.notify || {};
+    const shop = (id, item) => {
+      const so = !!item.soldOut;
+      return { ...item, soldOut: so, available: !so,
+        priceLabel: '₩' + item.price.toLocaleString('ko-KR'),
+        priceInk: so ? 'color-mix(in srgb, var(--color-text) 55%, transparent)' : 'var(--color-text)',
+        addLabel: cart[id] ? '담김 · ' + cart[id] : '장바구니',
+        notifyLabel: notify[id] ? '재입고 알림 신청됨' : '재입고 알림 받기',
+        onAdd: () => this.setState(s => ({ cart: { ...(s.cart || {}), [id]: ((s.cart || {})[id] || 0) + 1 } })),
+        onBuy: () => this.setState(s => ({ cart: { ...(s.cart || {}), [id]: Math.max(1, (s.cart || {})[id] || 0) } })),
+        onNotify: () => this.setState(s => ({ notify: { ...(s.notify || {}), [id]: !(s.notify || {})[id] } })) };
+    };
+    const cartCount = Object.values(cart).reduce((a, b) => a + b, 0);
+    return {
+      heroBg: red ? accent : paper,
+      heroInk: red ? paper : ink,
+      heroRule: red ? paper : 'var(--color-divider)',
+      kickerInk: red ? paper : 'var(--color-accent-700)',
+      heroBtnClass: red ? 'btn-secondary' : 'btn-primary',
+      closeBg: red ? ink : accent,
+      closeInk: paper,
+      heroSize: voice === 'Shout' ? 'clamp(48px, 12.5vw, 196px)' : 'clamp(44px, 7vw, 96px)',
+      stackCount: n,
+      cartCount,
+      noticeOpen: this.state.noticeOpen ?? true,
+      noticeIcon: (this.state.noticeOpen ?? true) ? '−' : '+',
+      toggleNotice: () => this.setState(s => ({ noticeOpen: !(s.noticeOpen ?? true) })),
+      motifs: [
+        { price: 89000, num: '01', slot: 'pendant-dessert', placeholder: '디저트 펜던트', title: '디저트', desc: '마카롱, 체리 타르트, 슈가 코팅까지. 먹고 싶을 만큼 반짝이는 미니어처.' },
+        { price: 124000, num: '02', slot: 'pendant-button', placeholder: '앤틱 단추 펜던트', title: '앤틱 단추', desc: '벼룩시장에서 찾은 오래된 단추의 패턴을 실버 위에 그대로 옮겼습니다.' },
+        { price: 156000, soldOut: true, num: '03', slot: 'pendant-locket', placeholder: '빈티지 로켓 펜던트', title: '빈티지 로켓', desc: '열면 작은 사진 한 장. 비밀 하나쯤 넣고 다니는 로켓 목걸이.' }
+      ].map(m => shop(m.slot, m)),
+      stack: pieces.slice(0, n).map((p, i) => shop('stack-' + (i + 1), { ...p, slot: 'stack-' + (i + 1), layer: 'LAYER ' + String(i + 1).padStart(2, '0') }))
+    };
+  }
+}
+</script>
+</body>
+</html>
