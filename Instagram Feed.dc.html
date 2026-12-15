@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html>
+<head><script src="./_runtime/open-from-disk.js" data-key="9e6cb03a-863e-4cbd-8ff0-128b7bfba1ea"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<title>@obsessed.jewelry | OBSESSED</title>
+<meta name="description" content="OBSESSED 인스타그램 피드 미리보기.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="_ds/modernist-5153f8e4-6a34-48e0-8cea-0d1dd568b0eb/styles.css">
+<script src="_ds/modernist-5153f8e4-6a34-48e0-8cea-0d1dd568b0eb/_ds_bundle.js"></script>
+<script src="./image-slot.js"></script>
+<style>
+body { margin: 0; background: var(--color-bg); color: var(--color-text); text-wrap: pretty; word-break: keep-all; }
+a { color: inherit; text-decoration: none; }
+a:hover { color: var(--color-accent-700); }
+</style>
+</helmet>
+<div style="min-height: 100vh; font-family: var(--font-body); display: flex; flex-direction: column;">
+  <nav class="nav" style="position: sticky; top: 0; z-index: 40; display: flex; flex-wrap: wrap; align-items: center; gap: 0 clamp(16px, 2.5vw, 28px); padding: 6px clamp(20px, 5vw, 72px);">
+    <a href="Personal Homepage.dc.html" class="nav-brand" style="flex: 1 0 auto; letter-spacing: 0.04em; min-height: 44px; display: inline-flex; align-items: center;">OBSESSED</a>
+    <div style="display: flex; gap: clamp(16px, 2.5vw, 28px); overflow-x: auto; scrollbar-width: none; max-width: 100%; flex: 0 1 auto;">
+      <a href="Personal Homepage.dc.html#pendants" style="font-size: 15px; white-space: nowrap; min-height: 44px; display: inline-flex; align-items: center;">제품</a>
+      <a href="Personal Homepage.dc.html#contact" style="font-size: 15px; white-space: nowrap; min-height: 44px; display: inline-flex; align-items: center;">문의</a>
+      <a href="Notice Board.dc.html" style="font-size: 15px; white-space: nowrap; min-height: 44px; display: inline-flex; align-items: center;">공지사항</a>
+    </div>
+  </nav>
+
+  <main style="flex: 1; width: 100%; max-width: 980px; margin: 0 auto; box-sizing: border-box; padding: clamp(40px, 7vw, 80px) clamp(20px, 5vw, 48px) clamp(56px, 9vw, 96px);">
+    <header style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 28px clamp(24px, 5vw, 56px); align-items: center; padding-bottom: 32px; border-bottom: 2px solid var(--color-text);">
+      <div style="aspect-ratio: 1 / 1; width: min(100%, 200px); position: relative; overflow: hidden; border: 2px solid var(--color-text);">
+        <image-slot id="ig-profile" shape="rect" style="position: absolute; inset: 0; width: 100%; height: 100%;" placeholder="프로필 이미지"></image-slot>
+      </div>
+      <div style="display: grid; gap: 14px; min-width: 0;">
+        <span style="font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--color-accent-700);">Instagram</span>
+        <h1 style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: clamp(28px, 4vw, 44px); line-height: 1.05; letter-spacing: -0.02em; margin: 0; overflow-wrap: anywhere;">@obsessed.jewelry</h1>
+        <p style="font-size: 15px; line-height: 1.7; margin: 0; max-width: 44ch;">디자이너 그레타의 집착을 담은 실버 925 주얼리.<br>펜던트 · 레이어드 반지 · 이어커프</p>
+        <span style="font-size: 14px; font-feature-settings: 'tnum' 1;">게시물 {{ count }}</span>
+        <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px;">
+          <a class="btn btn-primary" href="https://instagram.com/obsessed.jewelry" target="_blank" rel="noopener noreferrer" style="justify-content: flex-start; white-space: nowrap; flex: none;">Instagram에서 열기 ↗</a>
+          <a class="btn btn-ghost" href="Personal Homepage.dc.html" style="justify-content: flex-start; white-space: nowrap; flex: none;">← 홈으로</a>
+        </div>
+      </div>
+    </header>
+
+    <div role="tablist" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-bottom: 2px solid var(--color-divider); margin-bottom: 4px;">
+      <sc-for list="{{ tabs }}" as="t" hint-placeholder-count="4">
+        <button role="tab" onClick="{{ t.onPick }}" style="all: unset; cursor: pointer; box-sizing: border-box; min-height: 48px; padding: 14px 4px; font-size: 14px; font-weight: 600; letter-spacing: 0.02em; color: {{ t.fg }}; border-bottom: 3px solid {{ t.bar }}; margin-bottom: -2px;">{{ t.label }}</button>
+      </sc-for>
+    </div>
+
+    <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px;">
+      <sc-for list="{{ posts }}" as="p" hint-placeholder-count="8">
+        <div style="display: grid; position: relative; aspect-ratio: 1 / 1; overflow: hidden; background: var(--color-bg);">
+          <image-slot id="{{ p.id }}" shape="rect" fit="contain" style="position: absolute; inset: 0; width: 100%; height: 100%;" placeholder="{{ p.name }}"></image-slot>
+          <button onClick="{{ p.onOpen }}" aria-label="{{ p.name }} 게시물 보기" style="all: unset; cursor: pointer; position: absolute; inset: 0;"></button>
+        </div>
+      </sc-for>
+    </div>
+  </main>
+
+  <footer style="max-width: 980px; width: 100%; box-sizing: border-box; margin: 0 auto; padding: 28px clamp(20px, 5vw, 48px); border-top: 2px solid var(--color-divider); font-size: 13px; color: color-mix(in srgb, var(--color-text) 70%, transparent);">© 2026 OBSESSED</footer>
+  <sc-if value="{{ open }}" hint-placeholder-val="{{ false }}">
+    <div onClick="{{ onBackdrop }}" style="position: fixed; inset: 0; z-index: 50; overflow-y: auto; background: color-mix(in srgb, var(--color-text) 80%, transparent); padding: clamp(0px, 3vw, 40px); display: grid; place-items: center;">
+      <article role="dialog" aria-label="{{ cur.name }}" style="background: var(--color-bg); width: min(1040px, 100%); border: 2px solid var(--color-text); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));">
+        <div style="position: relative; aspect-ratio: 1 / 1; min-width: 0; background: var(--color-bg); border-right: 2px solid var(--color-divider);">
+          <image-slot id="{{ cur.id }}" shape="rect" fit="contain" style="position: absolute; inset: 0; width: 100%; height: 100%;" placeholder="{{ cur.name }}"></image-slot>
+          <button onClick="{{ prev }}" aria-label="이전 게시물" style="all: unset; cursor: pointer; position: absolute; left: 8px; top: 50%; transform: translateY(-50%); width: 44px; height: 44px; display: grid; place-items: center; background: var(--color-bg); border: 2px solid var(--color-text); font-size: 18px;">←</button>
+          <button onClick="{{ next }}" aria-label="다음 게시물" style="all: unset; cursor: pointer; position: absolute; right: 8px; top: 50%; transform: translateY(-50%); width: 44px; height: 44px; display: grid; place-items: center; background: var(--color-bg); border: 2px solid var(--color-text); font-size: 18px;">→</button>
+        </div>
+        <div style="display: flex; flex-direction: column; min-width: 0;">
+          <div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 18px; border-bottom: 2px solid var(--color-divider);">
+            <span style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 16px;">@obsessed.jewelry</span>
+            <button onClick="{{ close }}" aria-label="닫기" style="all: unset; cursor: pointer; width: 44px; height: 44px; display: grid; place-items: center; font-size: 20px;">✕</button>
+          </div>
+          <div style="flex: 1; padding: 18px; display: grid; gap: 10px; align-content: start;">
+            <span style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 22px; line-height: 1.25;">{{ cur.name }}</span>
+            <span style="font-size: 15px; font-feature-settings: 'tnum' 1;">{{ cur.priceLabel }}</span>
+            <p style="font-size: 15px; line-height: 1.7; margin: 0;">{{ cur.caption }}</p>
+            <span style="font-size: 14px; color: var(--color-accent-700);">#OBSESSED #실버주얼리 #{{ cur.tag }}</span>
+          </div>
+          <div style="padding: 14px 18px 18px; border-top: 2px solid var(--color-divider); display: grid; gap: 12px;">
+            <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+              <button onClick="{{ toggleLike }}" aria-pressed="{{ cur.liked }}" style="all: unset; cursor: pointer; box-sizing: border-box; min-height: 44px; padding: 10px 14px; border: 2px solid var(--color-text); background: {{ cur.likeBg }}; color: {{ cur.likeFg }}; font-size: 14px; font-weight: 600; white-space: nowrap;">{{ cur.likeLabel }}</button>
+              <button onClick="{{ toggleSave }}" aria-pressed="{{ cur.saved }}" style="all: unset; cursor: pointer; box-sizing: border-box; min-height: 44px; padding: 10px 14px; border: 2px solid var(--color-text); background: {{ cur.saveBg }}; color: {{ cur.saveFg }}; font-size: 14px; font-weight: 600; white-space: nowrap;">{{ cur.saveLabel }}</button>
+              <button onClick="{{ share }}" style="all: unset; cursor: pointer; box-sizing: border-box; min-height: 44px; padding: 10px 14px; border: 2px solid var(--color-text); font-size: 14px; font-weight: 600; white-space: nowrap;">{{ shareLabel }}</button>
+            </div>
+            <a class="btn btn-primary btn-block" href="{{ cur.href }}" style="justify-content: flex-start; white-space: nowrap;">제품 보러 가기 →</a>
+            <span style="font-size: 13px; font-feature-settings: 'tnum' 1; color: color-mix(in srgb, var(--color-text) 70%, transparent);">{{ cur.pos }}</span>
+          </div>
+        </div>
+      </article>
+    </div>
+  </sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+const POSTS = [
+  { id: 'pendant-dessert', group: 'pendant', name: '로만 드림', price: 89000, caption: '[게시물 캡션을 입력하세요.]' },
+  { id: 'pendant-button', group: 'pendant', name: '베네치아 스트라이프', price: 124000, caption: '[게시물 캡션을 입력하세요.]' },
+  { id: 'pendant-locket', group: 'pendant', name: '프리즘 펜던트', price: 156000, soldOut: true, caption: '[게시물 캡션을 입력하세요.]' },
+  { id: 'stack-1', group: 'stack', name: '클러스터 링', price: 48000, caption: '[게시물 캡션을 입력하세요.]' },
+  { id: 'stack-2', group: 'stack', name: '보헤미안 링', price: 72000, caption: '[게시물 캡션을 입력하세요.]' },
+  { id: 'ear-1', group: 'ear', name: '무라노 이어커프', price: 42000, caption: '[게시물 캡션을 입력하세요.]' },
+  { id: 'ear-2', group: 'ear', name: '크리스털 스트림 이어커프', price: 46000, caption: '[게시물 캡션을 입력하세요.]' },
+  { id: 'ear-3', group: 'ear', name: '세라믹 드롭 이어링', price: 58000, caption: '[게시물 캡션을 입력하세요.]' },
+  { id: 'greta-studio', group: 'story', name: '그레타의 작업대', caption: '[게시물 캡션을 입력하세요.]' }
+];
+const TAG = { pendant: '펜던트', stack: '레이어드반지', ear: '이어커프', story: '작업실' };
+const SECTION = { pendant: 'pendants', stack: 'layered', ear: 'ear', story: 'story' };
+const TABS = [['all', '전체'], ['pendant', '펜던트'], ['stack', '반지'], ['ear', '이어커프']];
+
+class Component extends DCLogic {
+  state = { tab: 'all', openId: null, liked: {}, saved: {}, shared: false };
+  componentDidMount() {
+    this._key = e => {
+      if (!this.state.openId) return;
+      if (e.key === 'Escape') this.setState({ openId: null });
+      if (e.key === 'ArrowRight') this.step(1);
+      if (e.key === 'ArrowLeft') this.step(-1);
+    };
+    window.addEventListener('keydown', this._key);
+  }
+  componentWillUnmount() { window.removeEventListener('keydown', this._key); document.body.style.overflow = ''; }
+  componentDidUpdate() { document.body.style.overflow = this.state.openId ? 'hidden' : ''; }
+  list() { const t = this.state.tab; return POSTS.filter(p => t === 'all' || p.group === t); }
+  step(d) { const l = this.list(); const i = l.findIndex(p => p.id === this.state.openId); if (i < 0) return; this.setState({ openId: l[(i + d + l.length) % l.length].id, shared: false }); }
+  renderVals() {
+    const tab = this.state.tab;
+    const S = this.state, l = this.list();
+    const posts = l.map(p => ({ ...p, onOpen: () => this.setState({ openId: p.id, shared: false }) }));
+    const c = POSTS.find(p => p.id === S.openId);
+    const ink = 'var(--color-text)', paper = 'var(--color-bg)';
+    const cur = c ? { ...c, tag: TAG[c.group], href: 'Personal Homepage.dc.html#' + SECTION[c.group],
+      priceLabel: c.price ? '₩' + c.price.toLocaleString('ko-KR') + (c.soldOut ? ' · 품절' : '') : '',
+      liked: !!S.liked[c.id], saved: !!S.saved[c.id],
+      likeLabel: S.liked[c.id] ? '♥ 좋아요' : '♡ 좋아요', likeBg: S.liked[c.id] ? ink : 'transparent', likeFg: S.liked[c.id] ? paper : ink,
+      saveLabel: S.saved[c.id] ? '저장됨' : '저장', saveBg: S.saved[c.id] ? ink : 'transparent', saveFg: S.saved[c.id] ? paper : ink,
+      pos: (l.findIndex(p => p.id === c.id) + 1) + ' / ' + l.length } : {};
+    return {
+      open: !!c, cur,
+      close: () => this.setState({ openId: null }),
+      onBackdrop: e => { if (e.target === e.currentTarget) this.setState({ openId: null }); },
+      prev: () => this.step(-1), next: () => this.step(1),
+      toggleLike: () => this.setState(s => ({ liked: { ...s.liked, [s.openId]: !s.liked[s.openId] } })),
+      toggleSave: () => this.setState(s => ({ saved: { ...s.saved, [s.openId]: !s.saved[s.openId] } })),
+      shareLabel: S.shared ? '링크 복사됨' : '공유',
+      share: () => { try { navigator.clipboard && navigator.clipboard.writeText('https://instagram.com/obsessed.jewelry'); } catch (e) {} this.setState({ shared: true }); },
+      count: POSTS.length,
+      posts,
+      tabs: TABS.map(([k, label]) => ({ label,
+        fg: tab === k ? 'var(--color-text)' : 'color-mix(in srgb, var(--color-text) 60%, transparent)',
+        bar: tab === k ? 'var(--color-text)' : 'transparent',
+        onPick: () => this.setState({ tab: k }) }))
+    };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,1 @@
+(function (s) { 'use strict'; if (location.protocol === 'file:' && s.fileKey === '9e6cb03a-863e-4cbd-8ff0-128b7bfba1ea') s.fileData = "- 모든 이미지는 컬러로 표시한다. Modernist 디자인 시스템의 .grayscale 흑백 처리를 사용하지 않는다.\n"; })(document.currentScript);

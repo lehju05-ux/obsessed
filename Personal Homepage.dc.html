@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html>
+<head><script src="./_runtime/open-from-disk.js" data-key="9e6cb03a-863e-4cbd-8ff0-128b7bfba1ea"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<title>OBSESSED | 실버 주얼리</title>
+<meta name="description" content="디자이너 그레타의 집착을 담은 실버 925 주얼리. 취향 집착 펜던트와 레이어링 링·뱅글 컬렉션.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="_ds/modernist-5153f8e4-6a34-48e0-8cea-0d1dd568b0eb/styles.css">
+<script src="_ds/modernist-5153f8e4-6a34-48e0-8cea-0d1dd568b0eb/_ds_bundle.js"></script>
+<script src="./image-slot.js"></script>
+<style>
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--color-bg); color: var(--color-text); text-wrap: pretty; word-break: keep-all; }
+a { color: inherit; text-decoration: none; }
+a:hover { color: var(--color-accent-700); }
+</style>
+</helmet>
+<div style="min-height: 100vh; font-family: var(--font-body);">
+  <nav class="nav" style="position: sticky; top: 0; z-index: 40; display: flex; flex-wrap: wrap; align-items: center; gap: 0 clamp(16px, 2.5vw, 28px); padding: 6px clamp(20px, 5vw, 72px);">
+    <a href="#" class="nav-brand" style="flex: 0 0 auto; letter-spacing: 0.04em; min-height: 44px; display: inline-flex; align-items: center;">OBSESSED</a>
+    <div style="display: flex; gap: clamp(16px, 2.5vw, 28px); overflow-x: auto; scrollbar-width: none; min-width: 0; flex: 1 1 calc((720px - 100%) * 999); margin-right: clamp(0px, calc((100% - 720px) * 999), 128px);">
+      <a href="#pendants" style="margin-left: auto; font-size: 15px; white-space: nowrap; min-height: 44px; display: inline-flex; align-items: center;">제품</a>
+      <a href="#size" style="font-size: 15px; white-space: nowrap; min-height: 44px; display: inline-flex; align-items: center;">사이즈</a>
+      <a href="#story" style="font-size: 15px; white-space: nowrap; min-height: 44px; display: inline-flex; align-items: center;">스토리</a>
+      <a href="#contact" style="font-size: 15px; white-space: nowrap; min-height: 44px; display: inline-flex; align-items: center;">문의</a>
+      <a href="#footer" style="font-size: 15px; white-space: nowrap; min-height: 44px; display: inline-flex; align-items: center;">공지사항</a>
+    </div>
+    <button onClick="{{ openCart }}" style="all: unset; cursor: pointer; position: absolute; top: 6px; right: clamp(20px, 5vw, 72px); min-height: 44px; display: inline-flex; align-items: center; font-size: 15px; font-weight: 600; white-space: nowrap; font-feature-settings: 'tnum' 1;">장바구니 {{ cartCount }}</button>
+  </nav>
+
+  <section style="background: {{ heroBg }}; color: {{ heroInk }};">
+    <div style="max-width: 1320px; margin: 0 auto; padding: clamp(48px, 8vw, 96px) clamp(20px, 5vw, 72px) clamp(40px, 6vw, 72px);">
+      <span style="display: block; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: {{ kickerInk }}; margin-bottom: 24px;">Jewelry by Greta — Seoul</span>
+      <h1 style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: {{ heroSize }}; line-height: 0.92; letter-spacing: -0.035em; margin: 0 0 0 -0.05em; white-space: nowrap;">OBSESSED</h1>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 32px clamp(24px, 5vw, 80px); margin-top: clamp(32px, 5vw, 56px); padding-top: 28px; border-top: 2px solid {{ heroRule }}; align-items: start;">
+        <p style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: clamp(22px, 2.6vw, 32px); line-height: 1.3; margin: 0; max-width: 20ch;">집착할 만큼 좋아하는 것들을, 몸에 걸 수 있게.</p>
+        <div>
+          <p style="font-size: 17px; line-height: 1.7; margin: 0; max-width: 46ch;">실버 925로, 디자이너 그레타의 사소하고 진지한 집착을 담은 주얼리.&nbsp; — 오늘 꽂힌 것이 내일의 주얼리가 됩니다.</p>
+          <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px;">
+            <a class="btn {{ heroBtnClass }}" href="#pendants" style="justify-content: flex-start; white-space: nowrap; flex: none;">컬렉션 보기</a>
+            <a class="btn btn-ghost" href="#layered" style="justify-content: flex-start; color: {{ heroInk }}; border-color: {{ heroInk }}; white-space: nowrap; flex: none;">레이어링 해보기</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+
+  <div style="max-width: 1320px; margin: 0 auto; padding: 0 clamp(20px, 5vw, 72px);">
+    <section id="pendants" style="padding: clamp(56px, 9vw, 104px) 0 clamp(48px, 8vw, 84px);">
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 20px clamp(24px, 5vw, 80px); align-items: end; margin-bottom: 40px;">
+        <div>
+          <span style="display: block; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--color-accent-700); margin-bottom: 16px;">Collection 01</span>
+          <h2 style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: clamp(32px, 4.4vw, 56px); line-height: 1.05; letter-spacing: -0.02em; margin: 0;">시간과 빛을 담은 펜던트</h2>
+          <p style="font-size: 16px; line-height: 1.7; margin: 0; max-width: 48ch; color: color-mix(in srgb, var(--color-text) 80%, transparent)">그레타가 요즘 꽂혀 있는 모티브들을 골라, 극도로 섬세하고 반짝이게 다시 재해석 했습니다. 작지만 가까이 볼수록 디테일이 많은 펜던트.</p><p style="font-size: 15px; letter-spacing: 0.04em; margin: 10px 0 0; color: color-mix(in srgb, var(--color-text) 70%, transparent);">Obsession Pendants</p>
+        </div>
+        
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); column-gap: clamp(16px, 3vw, 32px); border-top: 2px solid var(--color-divider);">
+        <sc-for list="{{ motifs }}" as="m" hint-placeholder-count="3">
+          <article style="padding: 24px 0 20px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; min-width: 0; border-bottom: 2px solid var(--color-divider);">
+            <div style="aspect-ratio: 4 / 5; width: 100%; min-width: 0; position: relative; overflow: hidden;">
+              <image-slot id="{{ m.id }}" shape="rect" style="position: absolute; inset: 0; width: 100%; height: 100%;" placeholder="{{ m.placeholder }}"></image-slot>
+            </div>
+            <button onClick="{{ m.onOpen }}" style="all: unset; cursor: pointer; display: flex; gap: 12px; align-items: baseline;">
+              <span style="width: 10px; height: 10px; background: var(--color-accent); flex: none; align-self: center;"></span>
+              <span style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 14px; font-feature-settings: 'tnum' 1;">{{ m.num }}</span>
+              <span style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 22px; line-height: 1.3;">{{ m.title }}</span>
+            </button>
+            <p style="font-size: 15px; line-height: 1.65; margin: 0; max-width: 40ch; color: color-mix(in srgb, var(--color-text) 78%, transparent);">{{ m.desc }}</p>
+            <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding-top: 16px; border-top: 2px solid var(--color-divider);">
+              <span style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 20px; font-feature-settings: 'tnum' 1; color: {{ m.priceInk }};">{{ m.priceLabel }}</span>
+              <sc-if value="{{ m.soldOut }}" hint-placeholder-val="{{ false }}"><span class="tag tag-neutral">품절</span></sc-if>
+            </div>
+            <button class="{{ m.ctaClass }}" onClick="{{ m.onOpen }}" style="justify-content: flex-start; white-space: nowrap; flex: none;">{{ m.ctaLabel }}</button>
+          </article>
+        </sc-for>
+      </div>
+    </section>
+
+    <hr style="height: 2px; border: 0; margin: 0; background: var(--color-divider);">
+
+    <section id="layered" style="padding: clamp(56px, 9vw, 104px) 0 clamp(48px, 8vw, 84px);">
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 20px clamp(24px, 5vw, 80px); align-items: end; margin-bottom: 40px;">
+        <div>
+          <span style="display: block; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--color-accent-700); margin-bottom: 16px;">Collection 02</span>
+          <h2 style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: clamp(32px, 4.4vw, 56px); line-height: 1.05; letter-spacing: -0.02em; margin: 0;">레이어드 반지</h2>
+          <p style="font-size: 15px; letter-spacing: 0.04em; margin: 10px 0 0; color: color-mix(in srgb, var(--color-text) 70%, transparent);">Impulse Layered Set</p>
+        </div>
+        <p style="font-size: 16px; line-height: 1.7; margin: 0; max-width: 48ch; color: color-mix(in srgb, var(--color-text) 80%, transparent);">하나만 끼면 심심하니까. 그레타의 감각대로 두 개를 과감하게 겹쳐 끼우는 스태킹 실버 링. 순서를 바꾸면 매일 다른 조합이 됩니다.</p>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 2px; background: var(--color-divider); border: 2px solid var(--color-divider);">
+        <sc-for list="{{ stack }}" as="s" hint-placeholder-count="2">
+          <div style="background: var(--color-bg); display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto 1fr; min-width: 0;">
+            <div style="aspect-ratio: 1 / 1; width: 100%; min-width: 0; position: relative; overflow: hidden;">
+              <image-slot id="{{ s.id }}" shape="rect" style="position: absolute; inset: 0; width: 100%; height: 100%;" placeholder="{{ s.placeholder }}"></image-slot>
+            </div>
+            <div style="padding: 16px; display: grid; gap: 14px; align-content: start; border-top: 2px solid var(--color-divider);">
+              <button onClick="{{ s.onOpen }}" style="all: unset; cursor: pointer; display: flex; justify-content: space-between; gap: 12px; align-items: baseline;">
+                <span style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 17px;">{{ s.name }}</span>
+                <span style="font-size: 13px; letter-spacing: 0.08em; color: var(--color-accent-700); font-feature-settings: 'tnum' 1; white-space: nowrap;">{{ s.layer }}</span>
+              </button>
+              <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;">
+                <span style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 18px; font-feature-settings: 'tnum' 1; color: {{ s.priceInk }};">{{ s.priceLabel }}</span>
+                <sc-if value="{{ s.soldOut }}" hint-placeholder-val="{{ false }}"><span class="tag tag-neutral">품절</span></sc-if>
+              </div>
+              <button class="{{ s.ctaClass }}" onClick="{{ s.onOpen }}" style="justify-content: flex-start; white-space: nowrap; flex: none;">{{ s.ctaLabel }}</button>
+            </div>
+          </div>
+        </sc-for>
+      </div>
+    </section>
+
+    <hr style="height: 2px; border: 0; margin: 0; background: var(--color-divider);">
+
+    <section id="ear" style="padding: clamp(56px, 9vw, 104px) 0 clamp(48px, 8vw, 84px);">
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 20px clamp(24px, 5vw, 80px); align-items: end; margin-bottom: 40px;">
+        <div>
+          <span style="display: block; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--color-accent-700); margin-bottom: 16px;">Collection 03</span>
+          <h2 style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: clamp(32px, 4.4vw, 56px); line-height: 1.05; letter-spacing: -0.02em; margin: 0;">이어커프 &amp; 이어링</h2>
+          <p style="font-size: 15px; letter-spacing: 0.04em; margin: 10px 0 0; color: color-mix(in srgb, var(--color-text) 70%, transparent);">Ear Cuffs &amp; Earrings</p>
+        </div>
+        <p style="font-size: 16px; line-height: 1.7; margin: 0; max-width: 48ch; color: color-mix(in srgb, var(--color-text) 80%, transparent);">귀 위로 올라가는 작은 집착. 피어싱 없이 끼우는 이어커프와 함께 매치하기 좋은 이어링.</p>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 2px; background: var(--color-divider); border: 2px solid var(--color-divider);">
+        <sc-for list="{{ ears }}" as="s" hint-placeholder-count="3">
+          <div style="background: var(--color-bg); display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto 1fr; min-width: 0;">
+            <div style="aspect-ratio: 1 / 1; width: 100%; min-width: 0; position: relative; overflow: hidden;">
+              <image-slot id="{{ s.id }}" shape="rect" style="position: absolute; inset: 0; width: 100%; height: 100%;" placeholder="{{ s.placeholder }}"></image-slot>
+            </div>
+            <div style="padding: 16px; display: grid; gap: 14px; align-content: start; border-top: 2px solid var(--color-divider);">
+              <button onClick="{{ s.onOpen }}" style="all: unset; cursor: pointer; display: flex; justify-content: space-between; gap: 12px; align-items: baseline;">
+                <span style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 17px;">{{ s.name }}</span>
+              </button>
+              <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;">
+                <span style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 18px; font-feature-settings: 'tnum' 1; color: {{ s.priceInk }};">{{ s.priceLabel }}</span>
+                <sc-if value="{{ s.soldOut }}" hint-placeholder-val="{{ false }}"><span class="tag tag-neutral">품절</span></sc-if>
+              </div>
+              <button class="{{ s.ctaClass }}" onClick="{{ s.onOpen }}" style="justify-content: flex-start; white-space: nowrap; flex: none;">{{ s.ctaLabel }}</button>
+            </div>
+          </div>
+        </sc-for>
+      </div>
+    </section>
+
+    <hr style="height: 2px; border: 0; margin: 0; background: var(--color-divider);">
+
+    <section id="size" style="padding: clamp(56px, 9vw, 104px) 0 clamp(48px, 8vw, 84px);">
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 20px clamp(24px, 5vw, 80px); align-items: end; margin-bottom: 40px;">
+        <div>
+          <span style="display: block; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--color-accent-700); margin-bottom: 16px;">Size Guide</span>
+          <h2 style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: clamp(32px, 4.4vw, 56px); line-height: 1.05; letter-spacing: -0.02em; margin: 0;">사이즈 가이드</h2>
+        </div>
+        <p style="font-size: 16px; line-height: 1.7; margin: 0; max-width: 48ch; color: color-mix(in srgb, var(--color-text) 80%, transparent);">실이나 종이띠로 손가락 마디·손목을 한 바퀴 감아 둘레를 잰 뒤 아래 표와 비교하세요. 두 사이즈 사이라면 큰 쪽을 권합니다. 어렵다면 문의로 둘레를 보내 주세요.</p>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 32px clamp(16px, 3vw, 32px);">
+        <div style="min-width: 0;">
+          <h3 style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 20px; margin: 0 0 12px;">반지 호수</h3>
+          <div style="overflow-x: auto;"><table class="table" style="width: 100%; min-width: 280px; font-feature-settings: 'tnum' 1;">
+            <thead><tr><th style="text-align: left;">호수</th><th style="text-align: left;">둘레</th><th style="text-align: left;">내경</th></tr></thead>
+            <tbody>
+              <tr><td>7호</td><td>47.0mm</td><td>15.0mm</td></tr>
+              <tr><td>9호</td><td>49.0mm</td><td>15.6mm</td></tr>
+              <tr><td>11호</td><td>51.0mm</td><td>16.2mm</td></tr>
+              <tr><td>13호</td><td>53.0mm</td><td>16.9mm</td></tr>
+              <tr><td>15호</td><td>55.0mm</td><td>17.5mm</td></tr>
+            </tbody>
+          </table></div>
+        </div>
+        <div style="min-width: 0;">
+          <h3 style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 20px; margin: 0 0 12px;">뱅글 내경 · 팔찌 길이</h3>
+          <div style="overflow-x: auto;"><table class="table" style="width: 100%; min-width: 280px; font-feature-settings: 'tnum' 1;">
+            <thead><tr><th style="text-align: left;">사이즈</th><th style="text-align: left;">치수</th><th style="text-align: left;">손목 둘레</th></tr></thead>
+            <tbody>
+              <tr><td>뱅글 S</td><td>내경 55mm</td><td>14–15cm</td></tr>
+              <tr><td>뱅글 M</td><td>내경 58mm</td><td>15–16cm</td></tr>
+              <tr><td>뱅글 L</td><td>내경 61mm</td><td>16–17cm</td></tr>
+              <tr><td>팔찌</td><td>16 / 17 / 18cm</td><td>손목 + 1.5cm</td></tr>
+            </tbody>
+          </table></div>
+        </div>
+        <div style="min-width: 0;">
+          <h3 style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 20px; margin: 0 0 12px;">펜던트 체인 길이</h3>
+          <div style="overflow-x: auto;"><table class="table" style="width: 100%; min-width: 280px; font-feature-settings: 'tnum' 1;">
+            <thead><tr><th style="text-align: left;">길이</th><th style="text-align: left;">착용 위치</th></tr></thead>
+            <tbody>
+              <tr><td>40cm</td><td>쇄골 바로 아래</td></tr>
+              <tr><td>45cm</td><td>쇄골 아래 2–3cm</td></tr>
+              <tr><td>50cm</td><td>가슴 윗부분</td></tr>
+            </tbody>
+          </table></div>
+        </div>
+      </div>
+    </section>
+
+    <hr style="height: 2px; border: 0; margin: 0; background: var(--color-divider);">
+
+    <section id="story" style="padding: clamp(56px, 9vw, 104px) 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 40px clamp(24px, 5vw, 80px); align-items: center;">
+      <div style="aspect-ratio: 4 / 3; width: 100%; min-width: 0; position: relative; overflow: hidden;">
+        <image-slot id="greta-studio" shape="rect" style="position: absolute; inset: 0; width: 100%; height: 100%;" placeholder="그레타의 작업대 사진"></image-slot>
+      </div>
+      <figure style="margin: 0;">
+        <span style="display: block; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--color-accent-700); margin-bottom: 20px;">Story</span>
+        <blockquote style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: clamp(24px, 2.8vw, 36px); line-height: 1.35; letter-spacing: -0.015em; margin: 0; max-width: 26ch;">“좋아하는 게 생기면 끝까지 파는 편이에요. 그 집착이 제가 만드는 것에서 가장 솔직한 부분이에요.”</blockquote>
+        <figcaption style="font-size: 15px; margin-top: 24px; color: color-mix(in srgb, var(--color-text) 70%, transparent);">— 그레타, OBSESSED 대표</figcaption>
+      </figure>
+    </section>
+
+</div><section id="contact" style="background: {{ closeBg }}; color: {{ closeInk }};">
+    <div style="max-width: 1320px; margin: 0 auto; padding: clamp(56px, 9vw, 96px) clamp(20px, 5vw, 72px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 40px clamp(24px, 5vw, 80px); align-items: end;">
+      <h3 style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: clamp(36px, 5vw, 60px); line-height: 1.1; letter-spacing: -0.015em; margin: 0;">당신의 다음 집착은 무엇인가요?</h3>
+      <div style="display: grid; border-top: 2px solid {{ closeInk }};">
+        <a href="https://claude.ai/artifact/L1RxEKahMLZmPSq8sJRzZ1" target="_blank" rel="noopener noreferrer" style="display: flex; justify-content: space-between; gap: 16px; padding: 18px 0; border-bottom: 2px solid {{ closeInk }}; color: {{ closeInk }}; font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: clamp(18px, 2vw, 22px);"><span>Instagram</span><span style="text-align: right;">@obsessed.jewelry ↗</span></a>
+        <a href="mailto:hello@obsessed.kr" style="display: flex; justify-content: space-between; gap: 16px; padding: 18px 0; border-bottom: 2px solid {{ closeInk }}; color: {{ closeInk }}; font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: clamp(18px, 2vw, 22px);" target="_blank" rel="noopener noreferrer"><span>주문 · 협업</span><span style="overflow-wrap: anywhere; text-align: right;">hello@obsessed.kr</span></a>
+      </div>
+    </div>
+  </section>
+
+  <footer id="footer" style="max-width: 1320px; margin: 0 auto; padding: clamp(40px, 6vw, 64px) clamp(20px, 5vw, 72px) 28px; display: grid; gap: 32px;">
+    <div style="display: flex; flex-wrap: wrap; gap: 32px clamp(24px, 5vw, 80px); align-items: flex-start;">
+      <div style="display: grid; gap: 8px; flex: 1 1 240px; min-width: 0;">
+        <span style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 22px; letter-spacing: 0.04em;">OBSESSED</span>
+        <span style="font-size: 14px; line-height: 1.6; color: color-mix(in srgb, var(--color-text) 75%, transparent);">디자이너 그레타의 실버 925 주얼리</span>
+        <a href="https://claude.ai/artifact/L1RxEKahMLZmPSq8sJRzZ1" target="_blank" rel="noopener noreferrer" style="font-size: 14px; font-weight: 600; text-decoration: underline; text-underline-offset: 3px;">Instagram @obsessed.jewelry</a>
+      </div>
+      <div style="flex: 2 1 360px; min-width: 0; display: grid; gap: 0;">
+        <a href="#notice" onClick="{{ openBoard }}" style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding-bottom: 12px; border-bottom: 2px solid var(--color-text);">
+          <span style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 18px;">공지사항</span>
+          <span style="font-size: 14px; color: var(--color-accent-700);">전체 보기 →</span>
+        </a>
+        <a href="#notice-1" onClick="{{ openBoardPost1 }}" style="display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 12px; align-items: center; padding: 14px 0; border-bottom: 2px solid var(--color-divider);">
+          <span class="tag tag-accent">안내</span>
+          <span style="font-size: 15px; font-weight: 600;">배송·교환·반품 안내</span>
+          <span style="font-size: 13px; font-feature-settings: 'tnum' 1; color: color-mix(in srgb, var(--color-text) 70%, transparent);">2026.11.24</span>
+        </a>
+      </div>
+    </div>
+    <span style="font-size: 13px; color: color-mix(in srgb, var(--color-text) 70%, transparent);">© 2026 OBSESSED</span>
+  </footer>
+
+  <sc-if value="{{ detailOpen }}" hint-placeholder-val="{{ false }}">
+    <div onClick="{{ onDetailBackdrop }}" style="position: fixed; inset: 0; z-index: 50; overflow-y: auto; background: color-mix(in srgb, var(--color-text) 55%, transparent); padding: clamp(0px, 3vw, 40px);">
+      <div role="dialog" aria-label="{{ d.name }}" style="background: var(--color-bg); max-width: 1120px; margin: 0 auto; border: 2px solid var(--color-text);">
+        <div style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px clamp(16px, 3vw, 28px); border-bottom: 2px solid var(--color-divider);">
+          <span style="font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--color-accent-700);">{{ d.collection }}</span>
+          <button class="btn btn-ghost" onClick="{{ closeDetail }}" style="justify-content: flex-start; white-space: nowrap; flex: none;">닫기 ✕</button>
+        </div>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr)); gap: 0;">
+          <div style="display: grid; gap: 2px; background: var(--color-divider); align-content: start; min-width: 0;">
+            <div style="aspect-ratio: 4 / 5; width: 100%; position: relative; overflow: hidden; background: var(--color-bg);">
+              <image-slot id="{{ d.id }}" shape="rect" style="position: absolute; inset: 0; width: 100%; height: 100%;" placeholder="{{ d.placeholder }}"></image-slot>
+            </div>
+            <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2px;">
+              <sc-for list="{{ d.gallery }}" as="g" hint-placeholder-count="3">
+                <div style="aspect-ratio: 1 / 1; position: relative; overflow: hidden; background: var(--color-bg);">
+                  <image-slot id="{{ g.slot }}" shape="rect" style="position: absolute; inset: 0; width: 100%; height: 100%;" placeholder="{{ g.ph }}"></image-slot>
+                </div>
+              </sc-for>
+            </div>
+          </div>
+          <div style="padding: clamp(20px, 3vw, 36px); display: grid; gap: 24px; align-content: start; min-width: 0;">
+            <div style="display: grid; gap: 10px;">
+              
+              <h2 style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: clamp(28px, 3.4vw, 40px); line-height: 1.1; letter-spacing: -0.015em; margin: 0;">{{ d.name }}</h2><div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px;">
+                <span style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 24px; font-feature-settings: 'tnum' 1;">{{ d.priceLabel }}</span>
+                <sc-if value="{{ d.soldOut }}" hint-placeholder-val="{{ false }}"><span class="tag tag-neutral">품절</span></sc-if>
+              </div>
+              <p style="font-size: 16px; line-height: 1.7; margin: 0; max-width: 48ch;">유약을 입힌 세라믹 조각이 가볍게 흔들립니다. 손으로 빚은 색감이 귓가에서 따뜻하게 살아납니다.</p>
+            </div>
+
+            <sc-if value="{{ d.available }}" hint-placeholder-val="{{ true }}">
+              <div style="display: grid; gap: 12px; padding-top: 20px; border-top: 2px solid var(--color-divider);">
+                <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px;">
+                  <span style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 16px;">{{ d.sizeTitle }}</span>
+                  <button onClick="{{ goSize }}" style="all: unset; cursor: pointer; font-size: 14px; color: var(--color-accent-700); text-decoration: underline; text-underline-offset: 3px;">사이즈 가이드</button>
+                </div>
+                <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+                  <sc-for list="{{ d.sizes }}" as="z" hint-placeholder-count="3">
+                    <button onClick="{{ z.onPick }}" style="all: unset; cursor: pointer; box-sizing: border-box; min-height: 44px; padding: 10px 16px; border: 2px solid var(--color-text); background: {{ z.bg }}; color: {{ z.fg }}; font-size: 15px; font-weight: 600; font-feature-settings: 'tnum' 1;">{{ z.label }}</button>
+                  </sc-for>
+                </div>
+                <sc-if value="{{ d.sizeError }}" hint-placeholder-val="{{ false }}">
+                  <span style="font-size: 14px; color: var(--color-accent-700);">사이즈를 선택해 주세요.</span>
+                </sc-if>
+                <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-top: 8px;">
+                  <div style="display: flex; align-items: center; border: 2px solid var(--color-text);">
+                    <button onClick="{{ d.dec }}" aria-label="수량 줄이기" style="all: unset; cursor: pointer; width: 44px; height: 44px; display: grid; place-items: center; font-size: 20px;">−</button>
+                    <span style="min-width: 36px; text-align: center; font-weight: 600; font-feature-settings: 'tnum' 1;">{{ d.qty }}</span>
+                    <button onClick="{{ d.inc }}" aria-label="수량 늘리기" style="all: unset; cursor: pointer; width: 44px; height: 44px; display: grid; place-items: center; font-size: 20px;">+</button>
+                  </div>
+                  <span style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 18px; font-feature-settings: 'tnum' 1;">합계 {{ d.totalLabel }}</span>
+                </div>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr)); gap: 8px;">
+                  <button class="btn btn-ghost" onClick="{{ d.onAdd }}" style="justify-content: flex-start; white-space: nowrap; flex: none;">장바구니 담기</button>
+                  <button class="btn btn-primary" onClick="{{ d.onBuy }}" style="justify-content: flex-start; white-space: nowrap; flex: none;">바로 구매</button>
+                </div>
+              </div>
+            </sc-if>
+
+            <sc-if value="{{ d.soldOut }}" hint-placeholder-val="{{ false }}">
+              <div style="display: grid; gap: 12px; padding-top: 20px; border-top: 2px solid var(--color-divider);">
+                <span style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 16px;">재입고 알림</span>
+                <sc-if value="{{ d.restockOpen }}" hint-placeholder-val="{{ true }}">
+                  <p style="font-size: 15px; line-height: 1.6; margin: 0;">다시 만들어지면 가장 먼저 알려드릴게요.</p>
+                  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr)); gap: 8px;">
+                    <input class="input" value="{{ restock }}" onChange="{{ onRestockInput }}" placeholder="이메일 또는 휴대폰 번호" style="min-height: 44px; box-sizing: border-box; width: 100%;">
+                    <button class="btn btn-primary" onClick="{{ d.onRestock }}" style="justify-content: flex-start; white-space: nowrap; flex: none;">알림 신청</button>
+                  </div>
+                  <sc-if value="{{ restockErr }}" hint-placeholder-val="{{ false }}">
+                    <span style="font-size: 14px; color: var(--color-accent-700);">{{ restockErr }}</span>
+                  </sc-if>
+                </sc-if>
+                <sc-if value="{{ d.restockDone }}" hint-placeholder-val="{{ false }}">
+                  <p style="font-size: 15px; line-height: 1.6; margin: 0;">신청 완료 — <strong>{{ d.restockTo }}</strong>(으)로 재입고 소식을 보내드립니다.</p>
+                </sc-if>
+              </div>
+            </sc-if>
+
+            <dl style="display: grid; grid-template-columns: auto minmax(0, 1fr); margin: 0; border-top: 2px solid var(--color-divider);">
+              <sc-for list="{{ d.info }}" as="r" hint-placeholder-count="5">
+                <dt style="padding: 12px 20px 12px 0; border-bottom: 2px solid var(--color-divider); font-size: 14px; font-weight: 600;">{{ r.k }}</dt><dd style="margin: 0; padding: 12px 0; border-bottom: 2px solid var(--color-divider); font-size: 14px; line-height: 1.5">{{ r.v }}</dd>
+                
+              </sc-for>
+            </dl>
+            <div style="display: grid; gap: 8px;">
+              <span style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 16px;">관리 방법</span>
+              <p style="font-size: 14px; line-height: 1.7; margin: 0;">착용 후 부드러운 천으로 닦아 지퍼백에 따로 보관해 주세요. 향수·땀·온천수에 닿으면 변색될 수 있습니다. 변색되었다면 실버 전용 광택천으로 가볍게 닦아 주세요.</p>
+            </div>
+          </div>
+        </div>
+        <sc-if value="{{ d.video }}" hint-placeholder-val="{{ false }}">
+          <div style="padding: clamp(20px, 3vw, 36px); border-top: 2px solid var(--color-divider); display: grid; gap: 14px;">
+            <span style="font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--color-accent-700);">Detail Film</span>
+            <video ref="{{ videoRef }}" src="{{ d.video }}" controls="" playsinline="" muted="" loop="" autoplay="" preload="auto" style="display: block; width: 100%; max-height: 80vh; background: var(--color-text); object-fit: contain;"></video>
+          </div>
+        </sc-if>
+        <div style="padding: clamp(20px, 3vw, 36px); border-top: 2px solid var(--color-divider); display: grid; gap: 8px;">
+          <span style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 20px;">후기 0</span>
+          <p style="font-size: 15px; line-height: 1.6; margin: 0; color: color-mix(in srgb, var(--color-text) 75%, transparent);">아직 등록된 후기가 없습니다. 구매 후 착용 사진과 함께 첫 후기를 남겨 주세요.</p>
+        </div>
+      </div>
+    </div>
+  </sc-if>
+
+  <sc-if value="{{ boardOpen }}" hint-placeholder-val="{{ false }}">
+    <div role="dialog" aria-label="공지사항" style="position: fixed; inset: 0; z-index: 70; overflow-y: auto; background: var(--color-bg); display: flex; flex-direction: column;">
+      <div style="position: sticky; top: 0; z-index: 1; background: var(--color-bg); border-bottom: 2px solid var(--color-divider); display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 6px clamp(20px, 5vw, 72px);">
+        <button onClick="{{ closeBoard }}" class="nav-brand" style="all: unset; cursor: pointer; font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 20px; letter-spacing: 0.04em; min-height: 44px; display: inline-flex; align-items: center;">OBSESSED</button>
+        <button class="btn btn-ghost" onClick="{{ closeBoard }}" style="justify-content: flex-start; white-space: nowrap; flex: none;">닫기 ✕</button>
+      </div>
+      <main style="flex: 1; width: 100%; max-width: 1320px; margin: 0 auto; box-sizing: border-box; padding: clamp(48px, 8vw, 96px) clamp(20px, 5vw, 72px) clamp(56px, 9vw, 104px);">
+        <span style="display: block; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--color-accent-700); margin-bottom: 16px;">Notice</span>
+        <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 16px; margin-bottom: 32px;">
+          <h1 style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: clamp(40px, 6vw, 72px); line-height: 1; letter-spacing: -0.025em; margin: 0;">공지사항</h1>
+          <span style="font-size: 14px; font-feature-settings: 'tnum' 1; color: color-mix(in srgb, var(--color-text) 72%, transparent);">전체 {{ boardCount }}건</span>
+        </div>
+        <div style="display: grid; grid-template-columns: clamp(32px, 6vw, 56px) minmax(0, 1fr) auto; gap: 16px; padding: 12px 0; border-top: 2px solid var(--color-text); border-bottom: 2px solid var(--color-text); font-size: 13px; font-weight: 600; letter-spacing: 0.04em;">
+          <span>번호</span><span>제목</span><span>작성일</span>
+        </div>
+        <sc-for list="{{ boardPosts }}" as="p" hint-placeholder-count="1">
+          <article style="border-bottom: 2px solid var(--color-divider);">
+            <button onClick="{{ p.toggle }}" aria-expanded="{{ p.open }}" style="all: unset; box-sizing: border-box; width: 100%; cursor: pointer; display: grid; grid-template-columns: clamp(32px, 6vw, 56px) minmax(0, 1fr) auto; gap: 16px; align-items: center; padding: 20px 0;">
+              <span style="font-size: 14px; font-feature-settings: 'tnum' 1;">{{ p.no }}</span>
+              <span style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px; min-width: 0;">
+                <span class="tag tag-accent">{{ p.tag }}</span>
+                <span style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: clamp(17px, 1.8vw, 20px); line-height: 1.35;">{{ p.title }}</span>
+                <span style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 20px; line-height: 1; color: var(--color-accent-700);">{{ p.icon }}</span>
+              </span>
+              <span style="font-size: 14px; font-feature-settings: 'tnum' 1; color: color-mix(in srgb, var(--color-text) 72%, transparent);">{{ p.date }}</span>
+            </button>
+            <sc-if value="{{ p.open }}" hint-placeholder-val="{{ true }}">
+              <div style="padding: 0 0 32px; display: grid; gap: 2px; background: var(--color-divider); border-top: 2px solid var(--color-divider);">
+                <sc-for list="{{ p.blocks }}" as="b" hint-placeholder-count="3">
+                  <div style="background: var(--color-bg); padding: 20px 0; display: flex; flex-wrap: wrap; gap: 8px clamp(16px, 4vw, 56px);">
+                    <span style="flex: 1 1 160px; font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 17px;">{{ b.h }}</span>
+                    <p style="font-size: 15px; line-height: 1.75; margin: 0; max-width: 62ch; flex: 3 1 320px; min-width: 0;">{{ b.t }}</p>
+                  </div>
+                </sc-for>
+              </div>
+            </sc-if>
+          </article>
+        </sc-for>
+        <div style="margin-top: 40px;">
+          <button class="btn btn-ghost" onClick="{{ closeBoard }}" style="justify-content: flex-start; white-space: nowrap; flex: none;">← 홈으로</button>
+        </div>
+      </main>
+    </div>
+  </sc-if>
+
+  <sc-if value="{{ cartOpen }}" hint-placeholder-val="{{ false }}">
+    <div onClick="{{ onCartBackdrop }}" style="position: fixed; inset: 0; z-index: 60; background: color-mix(in srgb, var(--color-text) 55%, transparent); display: flex; justify-content: flex-end;">
+      <aside role="dialog" aria-label="장바구니" style="background: var(--color-bg); width: min(460px, 100%); height: 100%; display: flex; flex-direction: column; border-left: 2px solid var(--color-text);">
+        <div style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 16px 20px; border-bottom: 2px solid var(--color-divider);">
+          <span style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 22px;">{{ cartTitle }}</span>
+          <button class="btn btn-ghost" onClick="{{ closeCart }}" style="justify-content: flex-start; white-space: nowrap; flex: none;">닫기 ✕</button>
+        </div>
+
+        <sc-if value="{{ isCart }}" hint-placeholder-val="{{ true }}">
+          <div style="flex: 1; overflow-y: auto; padding: 0 20px;">
+            <sc-if value="{{ cartEmpty }}" hint-placeholder-val="{{ false }}">
+              <div style="padding: 48px 0; display: grid; gap: 16px; justify-items: start;">
+                <p style="font-size: 16px; margin: 0;">장바구니가 비어 있습니다.</p>
+                <button class="btn btn-primary" onClick="{{ closeCart }}" style="justify-content: flex-start; white-space: nowrap; flex: none;">계속 둘러보기</button>
+              </div>
+            </sc-if>
+            <sc-for list="{{ lines }}" as="l" hint-placeholder-count="0">
+              <div style="display: grid; grid-template-columns: 72px minmax(0, 1fr); gap: 14px; padding: 16px 0; border-bottom: 2px solid var(--color-divider);">
+                <div style="width: 72px; height: 72px; position: relative; overflow: hidden;">
+                  <image-slot id="{{ l.slot }}" shape="rect" style="position: absolute; inset: 0; width: 100%; height: 100%;" placeholder="{{ l.name }}"></image-slot>
+                </div>
+                <div style="display: grid; gap: 8px; min-width: 0;">
+                  <div style="display: flex; justify-content: space-between; gap: 8px; align-items: baseline;">
+                    <span style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 16px;">{{ l.name }}</span>
+                    <button onClick="{{ l.remove }}" style="all: unset; cursor: pointer; font-size: 13px; text-decoration: underline; text-underline-offset: 3px;">삭제</button>
+                  </div>
+                  <span style="font-size: 14px; color: color-mix(in srgb, var(--color-text) 75%, transparent);">{{ l.size }} · {{ l.unitLabel }}</span>
+                  <div style="display: flex; justify-content: space-between; align-items: center; gap: 8px;">
+                    <div style="display: flex; align-items: center; border: 2px solid var(--color-text);">
+                      <button onClick="{{ l.dec }}" aria-label="수량 줄이기" style="all: unset; cursor: pointer; width: 40px; height: 40px; display: grid; place-items: center; font-size: 18px;">−</button>
+                      <span style="min-width: 28px; text-align: center; font-weight: 600; font-feature-settings: 'tnum' 1;">{{ l.qty }}</span>
+                      <button onClick="{{ l.inc }}" aria-label="수량 늘리기" style="all: unset; cursor: pointer; width: 40px; height: 40px; display: grid; place-items: center; font-size: 18px;">+</button>
+                    </div>
+                    <span style="font-weight: 600; font-feature-settings: 'tnum' 1;">{{ l.lineLabel }}</span>
+                  </div>
+                </div>
+              </div>
+            </sc-for>
+          </div>
+          <sc-if value="{{ cartHas }}" hint-placeholder-val="{{ false }}">
+            <div style="padding: 16px 20px 20px; border-top: 2px solid var(--color-text); display: grid; gap: 8px; font-feature-settings: 'tnum' 1;">
+              <div style="display: flex; justify-content: space-between; font-size: 15px;"><span>상품 금액</span><span>{{ subtotalLabel }}</span></div>
+              <div style="display: flex; justify-content: space-between; font-size: 15px;"><span>배송비</span><span>{{ shippingLabel }}</span></div>
+              <span style="font-size: 13px; color: color-mix(in srgb, var(--color-text) 72%, transparent);">{{ shippingHint }}</span>
+              <div style="display: flex; justify-content: space-between; font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 20px; padding-top: 8px; border-top: 2px solid var(--color-divider);"><span>합계</span><span>{{ totalLabel }}</span></div>
+              <button class="btn btn-primary btn-block" onClick="{{ toCheckout }}" style="justify-content: flex-start; margin-top: 8px; white-space: nowrap; flex: none;">주문하기</button>
+            </div>
+          </sc-if>
+        </sc-if>
+
+        <sc-if value="{{ isCheckout }}" hint-placeholder-val="{{ false }}">
+          <div style="flex: 1; overflow-y: auto; padding: 20px; display: grid; gap: 16px; align-content: start;">
+            <button onClick="{{ backToCart }}" style="all: unset; cursor: pointer; font-size: 14px; text-decoration: underline; text-underline-offset: 3px; justify-self: start;">← 장바구니로</button>
+            <label style="display: grid; gap: 6px; font-size: 14px; font-weight: 600;">받는 분
+              <input class="input" value="{{ form.name }}" onChange="{{ onName }}" placeholder="이름" style="min-height: 44px; box-sizing: border-box; width: 100%; font-weight: 400;">
+            </label>
+            <label style="display: grid; gap: 6px; font-size: 14px; font-weight: 600;">연락처
+              <input class="input" value="{{ form.phone }}" onChange="{{ onPhone }}" placeholder="010-0000-0000" inputmode="tel" style="min-height: 44px; box-sizing: border-box; width: 100%; font-weight: 400;">
+            </label>
+            <label style="display: grid; gap: 6px; font-size: 14px; font-weight: 600;">배송 주소
+              <input class="input" value="{{ form.addr }}" onChange="{{ onAddr }}" placeholder="도로명 주소, 상세 주소" style="min-height: 44px; box-sizing: border-box; width: 100%; font-weight: 400;">
+            </label>
+            <div style="display: grid; gap: 6px;">
+              <span style="font-size: 14px; font-weight: 600;">결제 수단</span>
+              <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border: 2px solid var(--color-text);">
+                <sc-for list="{{ payOpts }}" as="o" hint-placeholder-count="3">
+                  <button onClick="{{ o.onPick }}" style="all: unset; cursor: pointer; box-sizing: border-box; min-height: 44px; padding: 10px 12px; background: {{ o.bg }}; color: {{ o.fg }}; font-size: 14px; font-weight: 600;">{{ o.label }}</button>
+                </sc-for>
+              </div>
+            </div>
+            <sc-if value="{{ formErr }}" hint-placeholder-val="{{ false }}">
+              <span style="font-size: 14px; color: var(--color-accent-700);">{{ formErr }}</span>
+            </sc-if>
+          </div>
+          <div style="padding: 16px 20px 20px; border-top: 2px solid var(--color-text); display: grid; gap: 8px; font-feature-settings: 'tnum' 1;">
+            <div style="display: flex; justify-content: space-between; font-size: 15px;"><span>상품 {{ cartCount }}개 · 배송비 {{ shippingLabel }}</span></div>
+            <button class="btn btn-primary btn-block" onClick="{{ placeOrder }}" style="justify-content: flex-start; white-space: nowrap; flex: none;">{{ totalLabel }} 결제하기</button>
+          </div>
+        </sc-if>
+
+        <sc-if value="{{ isDone }}" hint-placeholder-val="{{ false }}">
+          <div style="flex: 1; padding: 40px 20px; display: grid; gap: 16px; align-content: start; justify-items: start;">
+            <span style="width: 14px; height: 14px; background: var(--color-accent);"></span>
+            <h3 style="font-family: var(--font-heading); font-weight: var(--font-heading-weight); font-size: 28px; line-height: 1.2; margin: 0;">주문이 접수되었습니다.</h3>
+            <p style="font-size: 15px; line-height: 1.7; margin: 0;">주문번호 <strong style="font-feature-settings: 'tnum' 1;">{{ orderNo }}</strong><br>출고되면 입력하신 연락처로 알려드릴게요.</p>
+            <button class="btn btn-primary" onClick="{{ finishOrder }}" style="justify-content: flex-start; white-space: nowrap; flex: none;">확인</button>
+          </div>
+        </sc-if>
+      </aside>
+    </div>
+  </sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;mood&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Gallery&quot;,&quot;Obsessed&quot;],&quot;default&quot;:&quot;Gallery&quot;,&quot;tsType&quot;:&quot;'Gallery' | 'Obsessed'&quot;,&quot;section&quot;:&quot;Feel&quot;},&quot;voice&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Shout&quot;,&quot;Whisper&quot;],&quot;default&quot;:&quot;Shout&quot;,&quot;tsType&quot;:&quot;'Shout' | 'Whisper'&quot;,&quot;section&quot;:&quot;Feel&quot;}}">
+const SIZES = {
+  chain: { title: '체인 길이', opts: ['40cm', '45cm', '50cm'] },
+  ring: { title: '반지 호수', opts: ['7호', '9호', '11호', '13호', '15호'] },
+  bangle: { title: '뱅글 내경', opts: ['S · 55mm', 'M · 58mm', 'L · 61mm'] },
+  bracelet: { title: '팔찌 길이', opts: ['16cm', '17cm', '18cm'] },
+  ear: { title: '구성', opts: ['한쪽', '한 쌍'] }
+};
+const P = [
+  { id: 'pendant-dessert', group: 'pendant', num: '01', title: '로만 드림', name: '로만 드림', placeholder: '디저트 펜던트', price: 89000, kind: 'chain', desc: '오랜 시간이 남긴 은은한 무지갯빛이 표면에 돕니다. 같은 펜던트라도 시간이 지나면 조금씩 다른 얼굴이 됩니다.' },
+  { id: 'pendant-button', group: 'pendant', video: 'assets/venezia-stripe.mp4', num: '02', title: '베네치아 스트라이프', name: '베네치아 스트라이프', placeholder: '앤틱 단추 펜던트', price: 124000, kind: 'chain', desc: '무라노의 수제 유리 특유의 줄무늬와 기포를 살렸습니다. 같은 패턴은 하나도 없습니다.' },
+  { id: 'pendant-locket', group: 'pendant', num: '03', title: '프리즘 펜던트', name: '프리즘 펜던트', placeholder: '빈티지 로켓 펜던트', price: 156000, soldOut: true, kind: 'chain', desc: '체코 보헤미안 크리스털이 빛을 받아 흩어집니다. 움직일 때마다 다른 반짝임을 보여 줍니다.' },
+  { id: 'stack-1', group: 'stack', name: '클러스터 링', placeholder: '링 1', price: 48000, kind: 'ring', desc: '로만글라스 조각들을 중심 스톤 둘레에 모았습니다. ' },
+  { id: 'stack-2', group: 'stack', name: '보헤미안 링', placeholder: '뱅글', price: 72000, kind: 'ring', desc: '볼륨감 있는 실버 뱅글. 얇은 팔찌들 사이에서 중심을 잡아줍니다.' },
+  { id: 'ear-1', group: 'ear', name: '무라노 이어커프', placeholder: '이어커프 1', price: 42000, kind: 'ear', desc: '[제품 설명을 입력하세요.]' },
+  { id: 'ear-2', group: 'ear', name: '크리스털 스트림 이어커프', placeholder: '이어커프 2', price: 46000, kind: 'ear', desc: '[제품 설명을 입력하세요.]' },
+  { id: 'ear-3', group: 'ear', name: '세라믹 드롭 이어링', placeholder: '이어링', price: 58000, kind: 'ear', dims: '3–5cm', desc: '[제품 설명을 입력하세요.]' }
+];
+const BY = Object.fromEntries(P.map(p => [p.id, p]));
+const NOTICES = [
+  { id: 1, tag: '안내', title: '배송·교환·반품 안내', date: '2026.11.24', blocks: [
+    { h: '배송', t: '결제 후 2–5영업일 이내 출고됩니다. 주문 제작 상품은 7–14영업일이 걸립니다. 배송비 3,000원, 50,000원 이상 구매 시 무료.' },
+    { h: '교환·반품', t: '상품 수령 후 7일 이내 신청할 수 있습니다. 단순 변심은 왕복 배송비 6,000원이 부과되며, 불량·오배송은 무료입니다.' },
+    { h: '불가 사항', t: '착용 흔적이 있거나 포장이 훼손된 경우, 각인·사이즈 맞춤 등 주문 제작 상품은 교환·반품이 어렵습니다.' }
+  ] }
+];
+const won = n => '₩' + n.toLocaleString('ko-KR');
+
+class Component extends DCLogic {
+  state = { cart: [], cartOpen: false, step: 'cart', detailId: null, detailSize: null, detailQty: 1, sizeError: false, restock: '', restockErr: '', restockDone: {}, form: { name: '', phone: '', addr: '' }, pay: '카드', formErr: '', orderNo: '', noticeOpen: true };
+
+  componentDidUpdate() { document.body.style.overflow = (this.state.detailId || this.state.cartOpen || this.state.boardOpen) ? 'hidden' : ''; }
+  componentWillUnmount() { document.body.style.overflow = ''; }
+
+  add(id, size, qty) {
+    this.setState(s => {
+      const key = id + '|' + size, cart = s.cart.slice(), i = cart.findIndex(c => c.key === key);
+      if (i >= 0) cart[i] = { ...cart[i], qty: cart[i].qty + qty }; else cart.push({ key, id, size, qty });
+      return { cart };
+    });
+  }
+  setQty(key, d) { this.setState(s => ({ cart: s.cart.map(c => c.key === key ? { ...c, qty: Math.max(1, c.qty + d) } : c) })); }
+  videoRef = el => {
+    if (this._vid && this._vid !== el) { this._vid.removeEventListener('pause', this._resume); this._vid.removeEventListener('ended', this._resume); }
+    this._vid = el;
+    if (!el) return;
+    el.muted = true; el.defaultMuted = true; el.loop = true; el.playsInline = true; el.autoplay = true;
+    el.addEventListener('pause', this._resume);
+    el.addEventListener('ended', this._resume);
+    this._resume();
+  };
+  _resume = () => {
+    const el = this._vid;
+    if (!el || el.seeking || document.hidden) return;
+    if (el.ended) el.currentTime = 0;
+    const p = el.play(); if (p && p.catch) p.catch(() => {});
+  };
+  open(id) { this.setState({ detailId: id, detailSize: null, detailQty: 1, sizeError: false, restock: '', restockErr: '' }); }
+
+  renderVals() {
+    const S = this.state;
+    const mood = this.props.mood ?? 'Gallery';
+    const voice = this.props.voice ?? 'Shout';
+    const red = mood === 'Obsessed';
+    const ink = 'var(--color-text)', paper = 'var(--color-bg)', accent = 'var(--color-accent)';
+
+    const card = (p, i) => ({ ...p, soldOut: !!p.soldOut,
+      layer: 'LAYER ' + String(i + 1).padStart(2, '0'),
+      priceLabel: won(p.price),
+      priceInk: p.soldOut ? 'color-mix(in srgb, var(--color-text) 55%, transparent)' : ink,
+      ctaClass: p.soldOut ? 'btn btn-ghost' : 'btn btn-primary',
+      ctaLabel: p.soldOut ? (S.restockDone[p.id] ? '재입고 알림 신청됨' : '재입고 알림 받기') : '옵션 선택 · 구매',
+      onOpen: () => this.open(p.id) });
+
+    let d = null;
+    const dp = S.detailId && BY[S.detailId];
+    if (dp) {
+      const sz = SIZES[dp.kind], done = S.restockDone[dp.id];
+      d = { ...dp, soldOut: !!dp.soldOut, available: !dp.soldOut,
+        collection: dp.group === 'pendant' ? 'Collection 01 — Obsession Pendants' : dp.group === 'ear' ? 'Collection 03 — Ear Cuffs & Earrings' : 'Collection 02 — Impulse Layered Set',
+        priceLabel: won(dp.price), totalLabel: won(dp.price * S.detailQty), qty: S.detailQty,
+        sizeTitle: sz.title, sizeError: S.sizeError,
+        sizes: sz.opts.map(label => ({ label, bg: S.detailSize === label ? ink : 'transparent', fg: S.detailSize === label ? paper : ink,
+          onPick: () => this.setState({ detailSize: label, sizeError: false }) })),
+        dec: () => this.setState(s => ({ detailQty: Math.max(1, s.detailQty - 1) })),
+        inc: () => this.setState(s => ({ detailQty: s.detailQty + 1 })),
+        onAdd: () => { if (!S.detailSize) return this.setState({ sizeError: true }); this.add(dp.id, S.detailSize, S.detailQty); this.setState({ detailId: null, cartOpen: true, step: 'cart' }); },
+        onBuy: () => { if (!S.detailSize) return this.setState({ sizeError: true }); this.add(dp.id, S.detailSize, S.detailQty); this.setState({ detailId: null, cartOpen: true, step: 'checkout', formErr: '' }); },
+        restockOpen: !done, restockDone: !!done, restockTo: done || '',
+        onRestock: () => {
+          const v = S.restock.trim();
+          const ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v) || v.replace(/\D/g, '').length >= 10;
+          if (!ok) return this.setState({ restockErr: '이메일 또는 휴대폰 번호를 정확히 입력해 주세요.' });
+          this.setState(s => ({ restockErr: '', restockDone: { ...s.restockDone, [dp.id]: v } }));
+        },
+        gallery: [{ slot: dp.id + '-2', ph: '디테일 컷' }, { slot: dp.id + '-3', ph: '측면 컷' }, { slot: dp.id + '-wear', ph: '모델 착용 컷' }],
+        info: [
+          { k: '소재', v: '실버 925' },
+          { k: '도금', v: '14K 도금' },
+          { k: '니켈프리', v: '0%' },
+          { k: '실측 치수', v: dp.dims || '50 cm' },
+          { k: '모델 착용', v: dp.kind === 'ring' ? '9호' : dp.name.includes('이어커프') ? 'ONLY ONE SIZE' : 'L size' }
+        ].filter(r => !((dp.kind === 'ring' || dp.name.includes('이어커프')) && r.k === '실측 치수')) };
+    }
+
+    const lines = S.cart.map(c => { const p = BY[c.id]; return { key: c.key, slot: c.id, name: p.name, size: c.size, qty: c.qty,
+      unitLabel: won(p.price), lineLabel: won(p.price * c.qty),
+      inc: () => this.setQty(c.key, 1), dec: () => this.setQty(c.key, -1),
+      remove: () => this.setState(s => ({ cart: s.cart.filter(x => x.key !== c.key) })) }; });
+    const subtotal = S.cart.reduce((a, c) => a + BY[c.id].price * c.qty, 0);
+    const shipping = subtotal === 0 || subtotal >= 50000 ? 0 : 3000;
+    const cartCount = S.cart.reduce((a, c) => a + c.qty, 0);
+    const setForm = k => e => { const v = e.target.value; this.setState(s => ({ form: { ...s.form, [k]: v }, formErr: '' })); };
+
+    return {
+      heroBg: red ? accent : paper,
+      heroInk: red ? paper : ink,
+      heroRule: red ? paper : 'var(--color-divider)',
+      kickerInk: red ? paper : 'var(--color-accent-700)',
+      heroBtnClass: red ? 'btn-secondary' : 'btn-primary',
+      closeBg: red ? ink : accent,
+      closeInk: paper,
+      heroSize: voice === 'Shout' ? 'clamp(48px, 12.5vw, 196px)' : 'clamp(44px, 7vw, 96px)',
+      motifs: P.filter(p => p.group === 'pendant').map(card),
+      stack: P.filter(p => p.group === 'stack').map(card),
+      ears: P.filter(p => p.group === 'ear').map(card),
+
+      detailOpen: !!d, d: d || {}, videoRef: this.videoRef,
+      closeDetail: () => this.setState({ detailId: null }),
+      onDetailBackdrop: e => { if (e.target === e.currentTarget) this.setState({ detailId: null }); },
+      goSize: () => this.setState({ detailId: null }, () => { const el = document.getElementById('size'); if (el) window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - 16, behavior: 'smooth' }); }),
+      restock: S.restock, restockErr: S.restockErr,
+      onRestockInput: e => this.setState({ restock: e.target.value, restockErr: '' }),
+
+      cartCount, cartOpen: S.cartOpen, lines,
+      cartEmpty: lines.length === 0, cartHas: lines.length > 0,
+      isCart: S.step === 'cart', isCheckout: S.step === 'checkout', isDone: S.step === 'done',
+      cartTitle: S.step === 'checkout' ? '주문서' : S.step === 'done' ? '주문 완료' : '장바구니',
+      subtotalLabel: won(subtotal), shippingLabel: shipping ? won(shipping) : '무료', totalLabel: won(subtotal + shipping),
+      shippingHint: shipping ? won(50000 - subtotal) + ' 더 담으면 무료 배송' : '무료 배송이 적용되었습니다.',
+      openCart: () => this.setState(s => ({ cartOpen: true, step: s.step === 'done' ? 'cart' : s.step })),
+      closeCart: () => this.setState(s => ({ cartOpen: false, step: s.step === 'done' ? 'cart' : s.step })),
+      onCartBackdrop: e => { if (e.target === e.currentTarget) this.setState(s => ({ cartOpen: false, step: s.step === 'done' ? 'cart' : s.step })); },
+      toCheckout: () => this.setState({ step: 'checkout', formErr: '' }),
+      backToCart: () => this.setState({ step: 'cart' }),
+      form: S.form, formErr: S.formErr,
+      onName: setForm('name'), onPhone: setForm('phone'), onAddr: setForm('addr'),
+      payOpts: ['카드', '간편결제', '무통장입금'].map(label => ({ label, bg: S.pay === label ? ink : 'transparent', fg: S.pay === label ? paper : ink, onPick: () => this.setState({ pay: label }) })),
+      placeOrder: () => {
+        const f = S.form;
+        if (!f.name.trim() || f.phone.replace(/\D/g, '').length < 10 || !f.addr.trim()) return this.setState({ formErr: '받는 분, 연락처, 배송 주소를 모두 입력해 주세요.' });
+        this.setState({ step: 'done', orderNo: 'OB' + String(Date.now()).slice(-8), cart: [] });
+      },
+      orderNo: S.orderNo,
+      finishOrder: () => this.setState({ cartOpen: false, step: 'cart' }),
+      boardOpen: !!S.boardOpen,
+      boardCount: NOTICES.length,
+      boardPosts: NOTICES.map((p, i) => { const o = !!(S.boardPostOpen || {})[p.id]; return { ...p, no: NOTICES.length - i, open: o, icon: o ? '−' : '+',
+        toggle: () => this.setState(s => ({ boardPostOpen: { ...(s.boardPostOpen || {}), [p.id]: !(s.boardPostOpen || {})[p.id] } })) }; }),
+      openBoard: e => { e.preventDefault(); this.setState({ boardOpen: true, boardPostOpen: { [NOTICES[0].id]: true } }); },
+      openBoardPost1: e => { e.preventDefault(); this.setState({ boardOpen: true, boardPostOpen: { 1: true } }); },
+      closeBoard: () => this.setState({ boardOpen: false })
+    };
+  }
+}
+</script>
+</body>
+</html>
